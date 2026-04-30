@@ -58,10 +58,10 @@ export default function Hero() {
               className="anim-item text-4xl sm:text-5xl md:text-6xl font-black leading-tight mb-4"
               style={{ opacity: 0, transform: 'translateY(20px)', transition: 'all 0.6s ease' }}
             >
-              CUCI SEPATU<br />
-              <span className="text-[#38BDF8]">1 JAM</span>{' '}
+              QUICK BRUSH<br />
+              <span className="text-[#38BDF8]">SHOES CARE & BAGS SPA</span>{' '}
               <span className="inline-block animate-float">⚡</span>
-              <br />SELESAI
+              <br />
             </h1>
 
             {/* Subheadline */}
