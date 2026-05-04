@@ -41,7 +41,7 @@ export default function Gallery() {
   }, []);
 
   return (
-    <section ref={sectionRef} className="py-20 md:py-28 bg-white overflow-hidden">
+    <section id="services" ref={sectionRef} className="py-20 md:py-28 bg-white overflow-hidden">
       <div className="max-w-6xl mx-auto px-4 sm:px-6">
         {/* Header */}
         <div

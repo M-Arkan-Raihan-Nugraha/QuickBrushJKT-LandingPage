@@ -1,6 +1,6 @@
 import { useEffect, useRef } from 'react';
 
-const WA_NUMBER = '+6281290363691';
+const WA_NUMBER = '+6285811909151';
 
 export default function Services() {
   const sectionRef = useRef<HTMLDivElement>(null);
@@ -27,7 +27,7 @@ export default function Services() {
   }, []);
 
   return (
-    <section id="services" ref={sectionRef} className="py-20 md:py-28 bg-[#F5F7FA]">
+    <section id="pricing" ref={sectionRef} className="py-20 md:py-28 bg-[#F5F7FA]">
       <div className="max-w-6xl mx-auto px-4 sm:px-6">
         {/* Header */}
         <div

@@ -44,7 +44,7 @@ export default function Solution() {
   }, []);
 
   return (
-    <section ref={sectionRef} className="py-20 md:py-28 bg-white overflow-hidden">
+    <section id="features" ref={sectionRef} className="py-20 md:py-28 bg-white overflow-hidden">
       <div className="max-w-6xl mx-auto px-4 sm:px-6">
         {/* Header */}
         <div

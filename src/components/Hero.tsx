@@ -1,7 +1,7 @@
 import { useEffect, useRef } from 'react';
 import { ChevronDown } from 'lucide-react';
 
-const WA_NUMBER = '+6281290363691';
+const WA_NUMBER = '+6285811909151';
 const WA_MESSAGE = encodeURIComponent('Halo QuickBrush! Saya ingin cuci sepatu');
 
 export default function Hero() {

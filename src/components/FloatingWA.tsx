@@ -1,6 +1,6 @@
 import { useState, useEffect } from 'react';
 
-const WA_NUMBER = '+6281290363691';
+const WA_NUMBER = '+6285811909151';
 const WA_MESSAGE = encodeURIComponent('Halo QuickBrush! Saya mau tanya-tanya soal cuci sepatu');
 
 export default function FloatingWA() {

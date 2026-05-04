@@ -7,11 +7,12 @@ const InstagramIcon = ({ className }: { className?: string }) => (
   </svg>
 );
 
-const WA_NUMBER = '+6281290363691';
+const WA_NUMBER = '+6285811909151';
 const WA_MESSAGE = encodeURIComponent('Halo QuickBrush! Saya ingin tanya-tanya');
 
 export default function Footer() {
   const navLinks = [
+    { label: 'Harga', href: '#pricing' },
     { label: 'Layanan', href: '#services' },
     { label: 'Kenapa Kami', href: '#why-us' },
     { label: 'Testimoni', href: '#testimonials' },
@@ -55,7 +56,7 @@ export default function Footer() {
                 </svg>
               </a>
               <a
-                href="https://instagram.com/quickbrushjakarta"
+                href="https://www.instagram.com/quickbrush.jkt/"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="w-10 h-10 rounded-xl flex items-center justify-center hover:scale-110 transition-transform"
@@ -65,7 +66,7 @@ export default function Footer() {
                 <InstagramIcon className="w-5 h-5" />
               </a>
               <a
-                href="mailto:hello@quickbrushjakarta.com"
+                href="mailto:quickbrush123@gmail.com"
                 className="w-10 h-10 bg-white/10 rounded-xl flex items-center justify-center hover:bg-white/20 hover:scale-110 transition-all"
                 aria-label="Email"
               >
@@ -126,35 +127,35 @@ export default function Footer() {
                   <div>
                     <p className="text-white/40 text-xs mb-0.5">WhatsApp</p>
                     <p className="text-white/80 text-sm font-medium group-hover:text-[#38BDF8] transition-colors">
-                      +62 812-9036-3691
+                      +62 858-1190-9151
                     </p>
                   </div>
                 </a>
               </li>
 
               <li>
-                <a href="mailto:hello@quickbrushjakarta.com" className="flex items-start gap-3 group">
+                <a href="mailto:quickbrush123@gmail.com" className="flex items-start gap-3 group">
                   <div className="w-8 h-8 bg-white/10 rounded-lg flex items-center justify-center flex-shrink-0 group-hover:bg-white/20 transition-colors">
                     <Mail className="w-3.5 h-3.5 text-white/60" />
                   </div>
                   <div>
                     <p className="text-white/40 text-xs mb-0.5">Email</p>
                     <p className="text-white/80 text-sm font-medium group-hover:text-[#38BDF8] transition-colors">
-                      hello@quickbrushjakarta.com
+                      quickbrush123@gmail.com
                     </p>
                   </div>
                 </a>
               </li>
 
               <li>
-                <a href="https://instagram.com/quickbrushjakarta" target="_blank" rel="noopener noreferrer" className="flex items-start gap-3 group">
+                <a href="https://www.instagram.com/quickbrush.jkt/" target="_blank" rel="noopener noreferrer" className="flex items-start gap-3 group">
                   <div className="w-8 h-8 bg-pink-500/20 rounded-lg flex items-center justify-center flex-shrink-0 group-hover:bg-pink-500/30 transition-colors">
                     <InstagramIcon className="w-3.5 h-3.5 text-pink-400" />
                   </div>
                   <div>
                     <p className="text-white/40 text-xs mb-0.5">Instagram</p>
                     <p className="text-white/80 text-sm font-medium group-hover:text-[#38BDF8] transition-colors">
-                      @quickbrushjakarta
+                      @quickbrush.jkt
                     </p>
                   </div>
                 </a>
@@ -181,7 +182,7 @@ export default function Footer() {
       {/* Bottom Bar */}
       <div className="max-w-6xl mx-auto px-4 sm:px-6 py-6 flex flex-col sm:flex-row items-center justify-between gap-3">
         <p className="text-white/40 text-sm text-center sm:text-left">
-          © 2024 QuickBrush Jakarta. All rights reserved.
+          © 2026 QuickBrushJKT. All rights reserved.
         </p>
         <p className="text-white/40 text-sm flex items-center gap-1.5">
           Made with <Heart className="w-3.5 h-3.5 text-red-400 fill-red-400" /> for Sneaker Lovers
