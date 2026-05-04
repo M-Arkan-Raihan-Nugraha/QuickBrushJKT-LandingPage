@@ -1,4 +1,4 @@
-import { MapPin, Phone, Mail, Zap, Heart } from 'lucide-react';
+import { MapPin, Phone, Mail, Heart } from 'lucide-react';
 
 // Instagram SVG Icon
 const InstagramIcon = ({ className }: { className?: string }) => (
